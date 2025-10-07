@@ -1,0 +1,492 @@
+@font-face {
+    font-family: sf-semibold;
+    src: url(./sf-pro-text_semibold.woff2);
+}
+@font-face {
+    font-family: sf-regular;
+    src: url(./sf-pro-text_regular.woff2);
+}
+@font-face {
+    font-family: sf-light;
+    src: url(./sf-pro-text_light.woff2);
+}
+@font-face {
+    font-family: sf-bold;
+    src: url(./sf-pro-display_bold.woff2);
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+#main{
+    height: 100%;
+    width: 100%;
+    font-family: sf-regular;
+}
+#nav{
+    position: sticky;
+    top: 0%;
+    height: 50px;
+    width: 100%;
+    background-color: #454545;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+}
+#nav a{
+    color: aliceblue;
+    text-decoration: none;
+    font-size: 16px;
+    font-family: sf-light;
+    font-weight: 100;
+}
+#center{
+    height: 84%;
+    width: 100%;
+    background-image: url(https://www.apple.com/v/home/ch/images/heroes/iphone-17-pro/hero_iphone_17_pro__bknyzxfk2agi_mediumtall_2x.jpg);
+    background-size: cover;
+    background-position: center;
+    color: aliceblue;
+    text-align: center;
+    padding: 40px;
+}
+#center h1{
+    font-size: 50px;
+    font-family: sf-semibold;
+}
+#center h5{
+    font-size: 28px;
+    font-family: sf-light;
+    padding: 10px;
+}
+#center #buttons{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    padding: 20px;
+}
+#center button{
+    font-size: 20px;
+    font-family: sf-light;
+    padding: 14px 20px;
+    border-radius: 50px;
+    border: none;
+    background-color: #0171E3;
+    color: aliceblue;
+}
+#center button:hover{
+    cursor: pointer;
+}
+#center #blank{
+    background-color: black;
+    border: 1px solid #0171E3;
+}
+#center #blank:hover{
+    background-color: #0171E3;
+}
+
+#center2{
+    height: 95%;
+    width: 100%;
+    background-image: url(https://www.apple.com/v/home/ch/images/heroes/iphone-air/hero_iphone_air__0gxyavihpiqu_mediumtall_2x.jpg);
+    background-size: cover;
+    background-position: center;
+    font-family: sf-semibold;
+    font-size: 30px;
+    text-align: center;
+    padding: 60px;
+    margin-top: 10px;
+}
+#center2 h5{
+    font-family: sf-light;
+    font-size: 28px;
+    padding-top: 10px;
+}
+#center2 #buttons{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    padding: 27px;
+}
+#center2 button{
+    padding: 14px 20px;
+    border-radius: 50px;
+    font-size: 20px;
+    font-family: sf-light;
+    background-color: #0171E3;
+    border: none;
+    color: aliceblue;
+}
+#center2 button:hover{
+    cursor: pointer;
+}
+#center2 #blank{
+    background-color: #F5F5F7;
+    color: #0171E3;
+    border: 1px solid #0171E3;
+}
+#center2 #blank:hover{
+    background-color: #0171E3;
+    color: aliceblue;
+}
+
+#center3{
+    height: 95%;
+    width: 100%;
+    background-image: url(https://www.apple.com/v/home/ch/images/heroes/iphone-17/hero_iphone_17__c5vvimu9a20y_mediumtall_2x.jpg);
+    background-size: cover;
+    background-position: center;
+    font-family: sf-semibold;
+    font-size: 30px;
+    text-align: center;
+    padding: 60px;
+    margin-top: 10px;
+}
+#center3 h5{
+    font-family: sf-light;
+    font-size: 28px;
+    padding-top: 5px;
+}
+#center3 #buttons{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    padding: 24px 20px 40px 20px;
+}
+#center3 button{
+    padding: 14px 20px;
+    border-radius: 50px;
+    font-size: 20px;
+    font-family: sf-light;
+    background-color: #0171E3;
+    border: none;
+    color: aliceblue;
+}
+#center3 button:hover{
+    cursor: pointer;
+}
+#center3 #blank{
+    background-color: #F5F5F7;
+    color: #0171E3;
+    border: 1px solid #0171E3;
+}
+#center3 #blank:hover{
+    background-color: #0171E3;
+    color: aliceblue;
+}
+
+#container{
+    height: 100%;
+    width: 100%;
+    margin-top: 5px;
+}
+#container1{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    height: 80%;
+    width: 100%;
+    padding: 5px 10px;
+}
+#container1 #icloud{
+    height: 100%;
+    width: 50%;
+    background-image: url(https://www.apple.com/v/home/ch/images/promos/icloud-plus/promo_icloud_plus__d4639vh3tz2a_medium_2x.jpg);
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    padding: 40px;
+}
+#container1 #icloud h1{
+    font-family: sf-semibold;
+    font-size: 35px;
+} 
+#container1 #icloud h5{
+    font-family: sf-light;
+    font-size: 20px;
+} 
+#container1 #icloud #buttons{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+}
+#container1 #icloud button{
+    font-size: 13px;
+    font-family: sf-light;
+    background-color: #0171E3;
+    color: aliceblue;
+    padding: 14px 20px;
+    border-radius: 50px;
+    border: none;
+}
+#container1 #icloud button:hover{
+    cursor: pointer;
+}
+#container1 #icloud #blank{
+    background-color: #F3F4F8;
+    color: #0171E3;
+    border: 1px solid #0171E3;
+}
+#container1 #icloud #blank:hover{
+    background-color: #0171E3;
+    color: aliceblue;
+}
+
+
+#container1 #games{
+    height: 100%;
+    width: 50%;
+    color: aliceblue;
+    background-image: url(https://www.apple.com/v/home/ch/images/promos/apple-games/promo_apple_games__bfy0db0xi602_medium_2x.jpg);
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    padding: 40px;
+}
+#container1 #games h1{
+    font-family: sf-semibold;
+    font-size: 35px;
+} 
+#container1 #games h5{
+    font-family: sf-light;
+    font-size: 20px;
+} 
+#container1 #games #buttons{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+}
+#container1 #games button{
+    font-size: 13px;
+    font-family: sf-light;
+    background-color: #0171E3;
+    color: aliceblue;
+    padding: 14px 20px;
+    border-radius: 50px;
+    border: none;
+}
+#container1 #games button:hover{
+    cursor: pointer;
+}
+
+
+#container2{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    height: 80%;
+    width: 100%;
+    padding: 10px;
+}
+#container2 #airpods{
+    height: 100%;
+    width: 50%;
+    background-image: url(https://www.apple.com/v/home/ch/images/promos/airpods-pro-3/promo_airpodspro_3__f6xmza7bglei_medium_2x.jpg);
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    padding: 40px;
+}
+#container2 #airpods h1{
+    font-family: sf-semibold;
+    font-size: 35px;
+} 
+#container2 #airpods h5{
+    font-family: sf-light;
+    font-size: 20px;
+} 
+#container2 #airpods #buttons{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+}
+#container2 #airpods button{
+    font-size: 13px;
+    font-family: sf-light;
+    background-color: #0171E3;
+    color: aliceblue;
+    padding: 14px 20px;
+    border-radius: 50px;
+    border: none;
+}
+#container2 #airpods button:hover{
+    cursor: pointer;
+}
+#container2 #airpods #blank{
+    background-color: #F3F4F8;
+    color: #0171E3;
+    border: 1px solid #0171E3;
+}
+#container2 #airpods #blank:hover{
+    background-color: #0171E3;
+    color: aliceblue;
+}
+
+
+#container2 #iPad{
+    height: 100%;
+    width: 50%;
+    color: aliceblue;
+    background-image: url(https://www.apple.com/v/home/ch/images/promos/ipad-air/promo_ipad_air_avail__6i02t7nujr62_medium_2x.jpg);
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    padding: 40px;
+}
+#container2 #iPad h1{
+    font-family: sf-semibold;
+    font-size: 35px;
+} 
+#container2 #iPad h5{
+    font-family: sf-light;
+    font-size: 20px;
+} 
+#container2 #iPad #buttons{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+}
+#container2 #iPad button{
+    font-size: 13px;
+    font-family: sf-light;
+    background-color: #0171E3;
+    color: aliceblue;
+    padding: 14px 20px;
+    border-radius: 50px;
+    border: none;
+}
+#container2 #iPad button:hover{
+    cursor: pointer;
+}
+#container2 #iPad #blank{
+    background-color: #B5DEED;
+    color: #0171E3;
+    border: 1px solid #0171E3;
+}
+#container2 #iPad #blank:hover{
+    background-color: #0171E3;
+    color: aliceblue;
+}
+
+
+#container3{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    height: 80%;
+    width: 100%;
+    padding: 5px 10px;
+}
+#container3 #trade{
+    height: 100%;
+    width: 50%;
+    background-image: url(https://www.apple.com/v/home/ch/images/promos/iphone-tradein/promo_iphone_tradein__bugw15ka691e_medium_2x.jpg);
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    padding: 40px;
+}
+#container3 #trade h1{
+    font-family: sf-semibold;
+    font-size: 35px;
+} 
+#container3 #trade h5{
+    font-family: sf-light;
+    font-size: 20px;
+} 
+#container3 #trade #buttons{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+}
+#container3 #trade button{
+    font-size: 13px;
+    font-family: sf-light;
+    background-color: #0171E3;
+    color: aliceblue;
+    padding: 14px 20px;
+    border-radius: 50px;
+    border: none;
+}
+#container3 #trade button:hover{
+    cursor: pointer;
+}
+#container3 #trade #blank{
+    background-color: #F3F4F8;
+    color: #0171E3;
+    border: 1px solid #0171E3;
+}
+#container3 #trade #blank:hover{
+    background-color: #0171E3;
+    color: aliceblue;
+}
+
+
+#container3 #card{
+    height: 100%;
+    width: 50%;
+    color: black;
+    background-image: url(https://www.apple.com/v/home/ch/images/promos/apple-card/promo_apple_card__5cm7draujpey_medium_2x.jpg);
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    padding: 40px;
+}
+#container3 #card h1{
+    font-family: sf-semibold;
+    font-size: 35px;
+} 
+#container3 #card h5{
+    font-family: sf-light;
+    font-size: 20px;
+} 
+#container3 #card #buttons{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+}
+#container3 #card button{
+    font-size: 13px;
+    font-family: sf-light;
+    background-color: #0171E3;
+    color: aliceblue;
+    padding: 14px 20px;
+    border-radius: 50px;
+    border: none;
+}
+#container3 #card button:hover{
+    cursor: pointer;
+}
+#container3 #card #blank{
+    background-color: #F5F5F7;
+    color: #0171E3;
+    border: 1px solid #0171E3;
+}
+#container3 #card #blank:hover{
+    background-color: #0171E3;
+    color: aliceblue;
+}
